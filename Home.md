@@ -19,15 +19,14 @@ Beamit AI is the initiator and key technology partner behind OG League. With its
 
 
 ## 2. [Getting started](2.-Getting-Started)
-## 3. Gameplay & Competitions
-    ### 3.1. How to Compete:  
-    ### 3.2. Scoring & Leaderboards  
+## 3. [Gameplay & Competitions](3.-Gameplay-&-Competitions)
+3.1. How to Compete:  
+3.2. Scoring & Leaderboards  
 ## 4. Features & Benefits
-    ### 4.1. NFTs Come to Life:
-    ### 4.2. Quests Across the Metaverse
-    ### 4.3. Rewards & Prizes
-    ### 4.4. Cost & Efficiency
-
+4.1. NFTs Come to Life:
+4.2. Quests Across the Metaverse
+4.3. Rewards & Prizes
+4.4. Cost & Efficiency
 ## 5. Community & Governance
 ## 6. FAQ 
 ## 7. Technical Details
