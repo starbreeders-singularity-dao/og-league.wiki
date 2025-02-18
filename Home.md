@@ -18,7 +18,7 @@ Powered by cutting-edge technology, we will host metaverse adventures within var
 Beamit AI is the initiator and key technology partner behind OG League. With its revolutionary decentralized AI, Beamit AI instantly transforms your NFT PFP or real image into a metaverse-ready 3D avatar. This integration not only enhances gameplay but also offers seamless cross-chain and cross-metaverse compatibility.
 
 
-## 2. Getting Started
+## 2. [Getting started](/2.-Getting-Started)
 ## 3. Gameplay & Competitions
     ### 3.1. How to Compete:  
     ### 3.2. Scoring & Leaderboards  
